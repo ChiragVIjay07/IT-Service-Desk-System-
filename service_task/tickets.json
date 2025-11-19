@@ -1,0 +1,18 @@
+[
+    {
+        "ID": "T-1000",
+        "EmployeeName": "Chirag",
+        "IssueDescription": "My key board is not working properly",
+        "DateCreated": "2025-11-18 12:44:17",
+        "Status": "Open",
+        "Resolution": "N/A"
+    },
+    {
+        "ID": "T-1001",
+        "EmployeeName": "Mohit",
+        "IssueDescription": "My CPU is not working",
+        "DateCreated": "2025-11-18 14:12:42",
+        "Status": "Open",
+        "Resolution": "N/A"
+    }
+]
